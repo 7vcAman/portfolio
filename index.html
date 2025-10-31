@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Muhammad Aman Idrees — Portfolio</title>
+
+  <!-- Tailwind CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="w-full border-b border-gray-300 bg-gray-850">
+      <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+        <!-- Profile + Name -->
+        <div class="flex items-center space-x-3">
+          <div class="w-10 h-10 rounded-full overflow-hidden shadow-md">
+            <img src="pf.jpg" alt="Muhammad Aman Idrees" class="object-cover w-full h-full">
+          </div>
+          <div>
+            <div class="text-lg font-semibold">Muhammad Aman Idrees</div>
+            <div class="text-sm text-muted">Computer Science Student</div>
+          </div>
+        </div>
+
+        <!-- Navigation + Theme -->
+        <div class="flex items-center space-x-3">
+          <nav class="hidden md:flex space-x-4 text-sm">
+            <button class="tab-btn text-muted hover:text-accent" data-tab="about">About</button>
+            <button class="tab-btn text-muted hover:text-accent" data-tab="skills">Skills</button>
+            <button class="tab-btn text-muted hover:text-accent" data-tab="projects">Projects</button>
+            <button class="tab-btn text-muted hover:text-accent" data-tab="contact">Contact</button>
+          </nav>
+          <button id="theme-toggle" aria-label="Toggle theme" class="p-2 rounded-md bg-accent hover:bg-accent-hover focus:outline-none text-white">
+            🌙
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-6xl mx-auto w-full flex flex-col md:flex-row mt-6 mb-12 px-4 md:px-0 gap-8">
+
+    
+<!-- Left column: sticky profile -->
+<aside class="md:w-1/3 w-full flex-shrink-0 flex flex-col items-start">
+  <div class="sticky top-36 flex flex-col items-start space-y-3 ml-6">
+    <div class="w-56 h-56 rounded-full overflow-hidden shadow-lg">
+      <img src="pf.jpg" alt="Muhammad Aman Idrees" class="object-cover w-full h-full">
+    </div>
+    <h1 class="text-2xl font-semibold text-accent">Muhammad Aman Idrees</h1>
+    <p class="text-muted text-sm max-w-xs">
+      Hello! I'm doing computer Science Engineering.I’m highly enthusiastic about learning new technologies.
+    </p>
+    <a href="#contact" class="btn w-44 text-center">Get in touch</a>
+  </div>
+</aside>
+
+
+
+
+      <!-- Right column: tab content -->
+      <section class="md:w-2/3 w-full flex justify-center md:justify-start">
+        <div id="tab-contents" class="space-y-6 w-full max-w-xl">
+
+          <!-- About Section (centered) -->
+          <article id="about" class="tab-content hidden">
+            <div class="flex justify-center">
+              <div class="bg-gray-850 rounded-2xl p-6 shadow-md w-full">
+                <h2 class="text-2xl font-semibold mb-3 text-accent">About</h2>
+                <p class="text-muted leading-relaxed">
+                  Okay ! So being a <strong>Developer</strong>, I have worked alot on different langaueges such as HTML ,CSS ,Javascript , react also on different Libraries and built multiple projects and also passionate about learning new technologies, solving problems, and building real-world software projects. 
+                
+                </p>
+                <div class="mt-6 grid grid-cols-2 gap-4">
+                  <div class="text-sm text-muted">
+                    <div class="font-medium text-gray-400">Location</div>
+                    <div>Gujrat, Pakistan</div>
+                  </div>
+                  <div class="text-sm text-muted">
+                    <div class="font-medium text-gray-400">Email</div>
+                    <div>23014119-052@uog.edu.pk</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Skills Section -->
+          <article id="skills" class="tab-content hidden bg-gray-850 rounded-2xl p-6 shadow-md">
+            <h2 class="text-2xl font-semibold mb-3 text-accent">Skills</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+              <div class="skill-chip">HTML5</div>
+              <div class="skill-chip">CSS3</div>
+              <div class="skill-chip">JavaScript</div>
+              <div class="skill-chip">React</div>
+              <div class="skill-chip">Python</div>
+              <div class="skill-chip">C++</div>
+              <div class="skill-chip">Data Structures</div>
+              <div class="skill-chip">Git & GitHub</div>
+            </div>
+            <div class="mt-6">
+              <h3 class="text-sm font-semibold text-gray-400 mb-2">Familiar Tools</h3>
+              <div class="flex flex-wrap gap-3">
+                <span class="tool">VS Code</span>
+                <span class="tool">Tailwind CSS</span>
+                <span class="tool">Node.js</span>
+                <span class="tool">MongoDB</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projects Section -->
+          <article id="projects" class="tab-content hidden bg-gray-850 rounded-2xl p-6 shadow-md">
+            <h2 class="text-2xl font-semibold mb-3 text-accent">Projects</h2>
+            <div class="grid sm:grid-cols-2 gap-4">
+
+              <!-- Project 1 -->
+              <div class="project-card">
+                <img src="project1.jpg" alt="Smart Notes" class="rounded-md w-full h-36 object-cover mb-3">
+                <h3 class="text-lg font-semibold">Clothing Store </h3>
+                <div class="mt-2 flex items-center justify-between">
+                  <div class="text-sm text-muted">Tech: HTML, CSS Tailwind, Javascript</div>
+                  <a href="#" class="text-accent hover:underline">View</a>
+                </div>
+              </div>
+
+              <!-- Project 2 -->
+              <div class="project-card">
+                <img src="project2.jpg" alt="Algorithm Visualizer" class="rounded-md w-full h-36 object-cover mb-3">
+                <h3 class="text-lg font-semibold">Algorithm Visualizer</h3>
+                <div class="mt-2 flex items-center justify-between">
+                  <div class="text-sm text-muted">Tech: JavaScript, Canvas</div>
+                  <a href="#" class="text-accent hover:underline">View</a>
+                </div>
+              </div>
+
+              <!-- Project 3 -->
+              <div class="project-card">
+                <img src="project3.jpg" alt="Hostel Management" class="rounded-md w-full h-36 object-cover mb-3">
+                <h3 class="text-lg font-semibold">Hostel Management</h3>
+                <div class="mt-2 flex items-center justify-between">
+                  <div class="text-sm text-muted">Tech: Python, SQLite</div>
+                  <a href="#" class="text-accent hover:underline">View</a>
+                </div>
+              </div>
+
+              <!-- Project 4 -->
+              <div class="project-card">
+                <img src="project4.jpg" alt="Portfolio Website" class="rounded-md w-full h-36 object-cover mb-3">
+                <h3 class="text-lg font-semibold">Portfolio Website</h3>
+                <div class="mt-2 flex items-center justify-between">
+                  <div class="text-sm text-muted">Tech: Tailwind, JS</div>
+                  <a href="#" class="text-accent hover:underline">View</a>
+                </div>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- Contact Section -->
+          <article id="contact" class="tab-content hidden bg-gray-850 rounded-2xl p-6 shadow-md">
+            <h2 class="text-2xl font-semibold mb-3 text-accent">Contact</h2>
+            <p class="text-muted mb-4">Want to work together? Send me a message.</p>
+            <form id="contact-form" class="space-y-3 max-w-xl">
+              <input class="input-field" type="text" placeholder="Your name" required>
+              <input class="input-field" type="email" placeholder="Your email" required>
+              <textarea class="input-field" rows="5" placeholder="Message" required></textarea>
+              <div class="flex items-center space-x-3">
+                <button class="btn" type="submit">Send Message</button>
+                <div id="contact-status" class="text-sm text-muted"></div>
+              </div>
+            </form>
+          </article>
+
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
